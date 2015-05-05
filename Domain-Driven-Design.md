@@ -1,0 +1,9 @@
+Here's some good thoughts on ["**The Building Blocks of a Domain Model**"](http://www.petrikainulainen.net/software-development/design/domain-driven-design-revisited/)
+
+> - **Entities** are objects which are defined by their identity. In other words, if an object has an identity which stays unchanged through its entire lifecycle, this object should be modelled as an entity.
+> - **Value** objects describe a property of a thing, and they don’t have their own identity or lifecycle. Often their lifecycle is bound to the lifecycle of an entity.
+> - **Services** contains operations that don’t belong to entities or value objects. If adding an operation to an entity or value object doesn’t feel natural to you, the odds are that you should add this operation to a service.
+> - **Modules** (Packages) are used to reduce cognitive overload. They give a developer the possibility to either investigate the internals of a single module without paying attention to other modules or investigate the relationships between modules without paying any attention to the implementation details.
+> - **Aggregates** are groups of objects which are treated as a single unit. Each aggregate has a root object which is used to access the other objects of the aggregate. Each aggregate has also a boundary which defines what objects belong to the aggregate in question.
+> - **Factories** are used to encapsulate the creation logic of an object or an aggregate. Factories are useful if the creation logic is complicated or reveals too much about the internal structure of the created object.
+Repositories are used to fetch entities from the used data storage and save the information of entities to it.
